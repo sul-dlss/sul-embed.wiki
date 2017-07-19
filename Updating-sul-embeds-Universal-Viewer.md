@@ -14,6 +14,12 @@ The `universalviewer` repo takes advantage of gitsubmodules. Clone it recursivel
 $ git clone https://github.com/sul-dlss/universalviewer.git --recursive
 ```
 
+Sul-embed also uses a configuration to set the viewer. For local development change your `config/settings.local.yml` file to specify UV for images:
+
+```yml
+image_viewer: Embed::Viewer::UVImage
+```
+
 ### Make sure you are on the correct branches
 
 `universalviewer` is currently being worked off of the `v3` branch. Inside `universalviewer/examples` (a git submodule) make sure to be on `gh-pages` branch.
