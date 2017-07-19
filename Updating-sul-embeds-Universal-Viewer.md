@@ -39,4 +39,9 @@ universalviewer $ grunt build
 ```sh
 sul-embed $ bundle exec rake uv:update
 ```
+
+### A handy one-liner
+```sh
+cd ../universalviewer/ && grunt build; cd - && bundle exec rake uv:update
+```
 Note: this expects a relative directory structure but can be overridden by env vars
