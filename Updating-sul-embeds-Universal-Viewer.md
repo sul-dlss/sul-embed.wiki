@@ -46,8 +46,15 @@ universalviewer $ grunt build
 sul-embed $ bundle exec rake uv:update
 ```
 
-### A handy one-liner
+### Handy one-liners
+
+In the universal viewer repo, to force a theme update:
 ```sh
-cd ../universalviewer/ && grunt build; cd - && bundle exec rake uv:update
+rm -rf node_modules/uv-en-gb-theme/ && npm install
 ```
+To refresh in sul-embed using the steps above: 
+```sh
+cd ../universalviewer/ && rm -rf src/themes && grunt build; cd - && bundle exec rake uv:update
+```
+ 
 Note: this expects a relative directory structure but can be overridden by env vars
