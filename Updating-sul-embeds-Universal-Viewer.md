@@ -52,7 +52,7 @@ In the universal viewer repo, to force a theme update:
 ```sh
 rm -rf node_modules/uv-en-gb-theme/ && npm install
 ```
-To refresh in sul-embed using the steps above: 
+To refresh in sul-embed using the steps above (you may need to npm install` between removing the themes directory and building if css isn't updating as expected): 
 ```sh
 cd ../universalviewer/ && rm -rf src/themes && grunt build; cd - && bundle exec rake uv:update
 ```
