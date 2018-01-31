@@ -22,7 +22,7 @@ image_viewer: Embed::Viewer::UVImage
 
 ### Make sure you are on the correct branches
 
-`universalviewer` is currently being worked off of the `v3` branch. Inside `universalviewer/examples` (a git submodule) make sure to be on `gh-pages` branch.
+`universalviewer` is currently being worked off of the `master` branch. Inside `universalviewer/examples` (a git submodule) make sure to be on `gh-pages` branch.
 
  `uv-en-GB-theme` is working off of `component` branch.
 
