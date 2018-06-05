@@ -24,7 +24,7 @@ image_viewer: Embed::Viewer::UVImage
 
 `universalviewer` is currently being worked off of the `master` branch. Inside `universalviewer/examples` (a git submodule) make sure to be on `gh-pages` branch.
 
- `uv-en-GB-theme` is working off of `component` branch.
+ `uv-en-GB-theme` is working off of `master` branch.
 
 ### Install dependencies
 
@@ -39,12 +39,15 @@ universalviewer $ npm install
 ```sh
 universalviewer $ grunt build
 ```
+**Note:** Ignore changes to the `examples` directory
 
 ### Update embed
 
 ```sh
 sul-embed $ bundle exec rake uv:update
 ```
+Commit all changes under `public/uv-3`
+Validate changes by running `spec/features/uv_spec`.
 
 ### Handy one-liners
 
@@ -56,5 +59,4 @@ To refresh in sul-embed using the steps above (you may need to npm install` betw
 ```sh
 cd ../universalviewer/ && rm -rf src/themes && grunt build; cd - && bundle exec rake uv:update
 ```
- 
 Note: this expects a relative directory structure but can be overridden by env vars
